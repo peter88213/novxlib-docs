@@ -3,11 +3,13 @@
 # For the full list of built-in configuration values, see the documentation:
 # https://www.sphinx-doc.org/en/master/usage/configuration.html
 
+from datetime import datetime
+
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = 'novx file format documentation'
-copyright = '2024 by Peter Triesberger. All rights reserved'
+copyright = f'2024-{datetime.now().year} by Peter Triesberger. All rights reserved'
 author = 'Peter Triesberger'
 version = '1.10'
 release = '1.10.1'
